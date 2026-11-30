@@ -1,13 +1,13 @@
 # BTCUSDT Scalper — Live Paper Trading (5m PDH/PDL confluence, time-capped)
 
-_Simulator only. No real money, no exchange account, no API keys. 5-minute bars, tight 1.5R/2.5R partials, hard 48-bar (240 min) time-stop, 100% position sizing. See README. Last updated: 2026-11-29T18:54:25.345344+00:00_
+_Simulator only. No real money, no exchange account, no API keys. 5-minute bars, tight 1.5R/2.5R partials, hard 48-bar (240 min) time-stop, 100% position sizing. See README. Last updated: 2026-11-30T00:58:54.646951+00:00_
 
-**News sentiment**: -0.323 (bearish) - RSS keyword score -0.538 over 57 headlines, GDELT global tone +0.000. Gate blocks counter-trend technical entries past ±0.4; autotrade can open a small (20% sized) news-only position past ±0.75 (forward-test only, not backtested - see README). Computed: 2026-11-29T18:54:12.396127+00:00
+**News sentiment**: -0.343 (bearish) - RSS keyword score -0.571 over 57 headlines, GDELT global tone +0.000. Gate blocks counter-trend technical entries past ±0.4; autotrade can open a small (20% sized) news-only position past ±0.75 (forward-test only, not backtested - see README). Computed: 2026-11-30T00:58:41.472613+00:00
 
 ## BTCUSDT
 
 - Equity: **99.54 USDT** (started at 100.00)
-- Last processed bar: 2026-11-29 18:45:00+00:00
+- Last processed bar: 2026-11-30 00:50:00+00:00
 - Technical setups blocked by news gate since reset: 0 long(s), 0 short(s)
 - Position: **flat**
 
